@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: T2CAMPOSCRUZJHOSEPANTONY
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  datasource:
+    url: jdbc:mysql://localhost:3306/LibroBD?createDatabaseIfNotExist=true&serverTimezone=UTC
+    username: root
+    password: mysql
